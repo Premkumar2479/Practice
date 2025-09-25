@@ -1,2 +1,2 @@
 # Practice
-This is only for practice
+This is only for practice.
